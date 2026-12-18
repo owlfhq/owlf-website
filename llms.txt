@@ -23,8 +23,6 @@ Serving: Mississauga, Ontario, first. Availability depends on the area and the s
 ## Pages
 
 - [Home: services, how it works and common questions](https://owlf.one/)
-- [How it works for pros](https://app.owlf.one/pro-guide)
-- [Join as a pro](https://app.owlf.one/join)
 - [Contact](https://app.owlf.one/contact)
 - [Customer terms](https://owlf.one/terms)
 - [Privacy policy](https://owlf.one/privacy)
