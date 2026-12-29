@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f3eb">
-  <title>owlf — A home job? Start with “Hi.”</title>
+  <title>owlf — A home service? Start with “Hi.”</title>
   <meta name="description" content="From a dripping tap to a move-out clean, tell owlf what you need in your own words. Start with a message in WhatsApp.">
   <link rel="canonical" href="https://owlf.one/">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
@@ -80,9 +80,6 @@
     <nav class="main-nav" id="main-nav" aria-label="Main navigation">
       <a href="#services">Services</a><a href="#how">How it works</a><a href="#questions">Questions</a>
     </nav>
-    <a class="button button-ink nav-cta" data-wa data-message="Hi" href="https://wa.me/12496800033?text=Hi">
-      <span>Start a request</span>
-    </a>
   </div>
 </header>
 
@@ -91,7 +88,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-rule"></span>Everyday home jobs</p>
-        <h1>A home job?<br>Start with<br><em>“Hi.”</em></h1>
+        <h1>A home service?<br>Start with<br><em>“Hi.”</em></h1>
         <p class="hero-lede">From a dripping tap to a move-out clean, tell us what you need in your own words.</p>
         <div class="hero-actions">
           <a class="button button-green" data-wa data-message="Hi" href="https://wa.me/12496800033?text=Hi">
@@ -104,8 +101,8 @@
       </div>
 
       <div class="hero-art" aria-label="Illustration of a Canadian home with everyday home-service details">
-        <div class="art-note note-one"><span class="note-mark">01</span><span>Little repairs</span></div>
-        <div class="art-note note-two"><span class="note-mark">02</span><span>Home upkeep</span></div>
+        <a class="art-note note-one" href="#services"><span class="note-mark" aria-hidden="true">01</span><span>Little repairs</span></a>
+        <a class="art-note note-two" href="#services"><span class="note-mark" aria-hidden="true">02</span><span>Home upkeep</span></a>
         <svg class="home-drawing" viewBox="0 0 760 570" role="img" aria-label="Illustration of a Canadian home" aria-describedby="home-art-desc">
           <desc id="home-art-desc">A hand-drawn brick house with a front porch, window boxes, a kitchen tap, a light switch, laundry and a snow shovel.</desc>
           <ellipse cx="382" cy="508" rx="298" ry="31" fill="#d8dfd1" opacity=".63"/>
@@ -189,55 +186,60 @@
       <div class="service-grid">
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">01 <i>/ 08</i></span><span class="service-icon service-icon--plumbing" aria-hidden="true"></span></div>
-          <h3>Plumbing</h3><p class="card-summary">Leaky taps, blocked drains and other plumbing jobs.</p>
-          <ul class="service-tags"><li>Tap &amp; faucet repair</li><li>Drain clearing</li><li>Pipe leaks &amp; bursts</li><li>Toilet &amp; flush repair</li><li>Water heaters</li></ul>
+          <h3>Plumbing</h3>
+          <ul class="service-tags"><li>Tap &amp; faucet repair</li><li>Drain clearing</li><li>Pipe leaks &amp; bursts</li><li>Toilet &amp; flush repair</li><li>Water heaters</li><li>Other plumbing</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about plumbing for my home." href="https://wa.me/12496800033?text=Hi">Ask about plumbing <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">02 <i>/ 08</i></span><span class="service-icon service-icon--electrical" aria-hidden="true"></span></div>
-          <h3>Electrical</h3><p class="card-summary">Lights, switches, outlets and wiring.</p>
-          <ul class="service-tags"><li>General wiring</li><li>Switches &amp; outlets</li><li>Ceiling &amp; exhaust fans</li><li>Lights &amp; fixtures</li><li>Breaker issues</li></ul>
+          <h3>Electrical</h3>
+          <ul class="service-tags"><li>General wiring</li><li>Switches &amp; outlets</li><li>Ceiling &amp; exhaust fans</li><li>Lights &amp; fixtures</li><li>Breaker issues</li><li>Other electrical</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about an electrical job for my home." href="https://wa.me/12496800033?text=Hi">Ask about electrical work <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">03 <i>/ 08</i></span><span class="service-icon service-icon--ac-heating" aria-hidden="true"></span></div>
-          <h3>AC &amp; heating</h3><p class="card-summary">Air conditioning, heating and seasonal servicing.</p>
-          <ul class="service-tags"><li>AC repair</li><li>Servicing &amp; cleaning</li><li>Installation</li><li>Furnace &amp; heating</li></ul>
+          <h3>AC &amp; heating</h3>
+          <ul class="service-tags"><li>AC repair</li><li>Servicing &amp; cleaning</li><li>Installation</li><li>Furnace &amp; heating</li><li>Other heating &amp; cooling</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about AC or heating service for my home." href="https://wa.me/12496800033?text=Hi">Ask about AC & heating <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">04 <i>/ 08</i></span><span class="service-icon service-icon--major-appliances" aria-hidden="true"></span></div>
-          <h3>Major appliances</h3><p class="card-summary">Help with washing machines, fridges and microwaves.</p>
-          <ul class="service-tags"><li>Washing machines</li><li>Refrigerators</li><li>Microwave ovens</li></ul>
+          <h3>Major appliances</h3>
+          <ul class="service-tags"><li>Washing machines</li><li>Refrigerators</li><li>Microwave ovens</li><li>Other appliances</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about a major appliance repair." href="https://wa.me/12496800033?text=Hi">Ask about an appliance <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">05 <i>/ 08</i></span><span class="service-icon service-icon--home-maintenance" aria-hidden="true"></span></div>
-          <h3>Home maintenance</h3><p class="card-summary">Small repairs, furniture assembly, painting and more.</p>
-          <ul class="service-tags"><li>Furniture assembly</li><li>Door locks</li><li>Painting &amp; touch-ups</li><li>Drywall &amp; patching</li><li>Window screens</li><li>Mounting &amp; hanging</li></ul>
+          <h3>Home maintenance</h3>
+          <ul class="service-tags"><li>Furniture assembly</li><li>Door locks</li><li>Painting &amp; touch-ups</li><li>Drywall &amp; patching</li><li>Window screens</li><li>Mounting &amp; hanging</li><li>Other home repairs</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about a home maintenance job." href="https://wa.me/12496800033?text=Hi">Ask about home maintenance <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">06 <i>/ 08</i></span><span class="service-icon service-icon--moving-hauling" aria-hidden="true"></span></div>
-          <h3>Moving &amp; hauling</h3><p class="card-summary">Help moving furniture or hauling away unwanted items.</p>
-          <ul class="service-tags"><li>Single-item moving</li><li>Furniture shifting</li><li>Junk removal &amp; hauling</li></ul>
+          <h3>Moving &amp; hauling</h3>
+          <ul class="service-tags"><li>Single-item moving</li><li>Furniture shifting</li><li>Junk removal &amp; hauling</li><li>Other moving &amp; hauling</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about moving or hauling help." href="https://wa.me/12496800033?text=Hi">Ask about moving or hauling <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">07 <i>/ 08</i></span><span class="service-icon service-icon--cleaning-services" aria-hidden="true"></span></div>
-          <h3>Cleaning services</h3><p class="card-summary">Deep cleaning, carpet care and move-in or move-out cleans.</p>
-          <ul class="service-tags"><li>Deep home cleaning</li><li>Sofa &amp; carpet cleaning</li><li>Move-in / move-out cleaning</li></ul>
+          <h3>Cleaning services</h3>
+          <ul class="service-tags"><li>Deep home cleaning</li><li>Sofa &amp; carpet cleaning</li><li>Move-in / move-out cleaning</li><li>Other cleaning</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about a cleaning service." href="https://wa.me/12496800033?text=Hi">Ask about cleaning <span aria-hidden="true">↗</span></a>
         </article>
         <article class="service-card reveal">
           <div class="service-card-top"><span class="service-number">08 <i>/ 08</i></span><span class="service-icon service-icon--lawn-yard-care" aria-hidden="true"></span></div>
-          <h3>Lawn &amp; yard care</h3><p class="card-summary">Lawn care, snow shovelling and gutter cleaning.</p>
-          <ul class="service-tags"><li>Lawn mowing &amp; care</li><li>Snow shovelling</li><li>Gutter cleaning</li></ul>
+          <h3>Lawn &amp; yard care</h3>
+          <ul class="service-tags"><li>Lawn mowing &amp; care</li><li>Snow shovelling</li><li>Gutter cleaning</li><li>Other yard work</li></ul>
           <a class="card-example" data-wa data-message="Hi, I’d like to ask about lawn or yard care." href="https://wa.me/12496800033?text=Hi">Ask about lawn & yard care <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card service-card--more reveal">
+          <h3>And more services</h3>
+          <ul class="service-tags"><li>Car care</li><li>Pest control</li><li>Roofing &amp; eavestroughs</li><li>Locks &amp; security</li><li>Flooring &amp; tiles</li><li>Concrete &amp; masonry</li><li>Chimneys &amp; wood stoves</li><li>Pools &amp; hot tubs</li><li>Septic &amp; wells</li><li>Something else</li></ul>
+          <a class="card-example" data-wa data-message="Hi, I’d like to ask about another job for my home." href="https://wa.me/12496800033?text=Hi">Ask about another job <span aria-hidden="true">↗</span></a>
         </article>
       </div>
 
-      <p class="catalog-note"><span aria-hidden="true">✳</span>Don’t see what you need? Tell us about the job anyway.</p>
+      <p class="catalog-note"><span aria-hidden="true">✳</span><strong>Don’t see what you need? <a data-wa data-message="Hi" href="https://wa.me/12496800033?text=Hi">Tell us about the job anyway.</a></strong></p>
     </div>
   </section>
 

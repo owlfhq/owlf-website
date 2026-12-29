@@ -18,7 +18,7 @@ For each text element, assign one decision:
 - Prefer concrete everyday language: dripping tap, blocked drain, move-out clean, share your area.
 - Use Canadian spelling where applicable (e.g. neighbourhood, shovelling).
 - Keep headings short and specific. Do not force every heading to be a slogan.
-- The chosen brand line is **“A home job? Start with ‘Hi.’”**
+- The chosen brand line is **“A home service? Start with ‘Hi.’”**
 - Do not use generic startup/AI phrases such as “made easier,” “check what’s possible,” “the next step for your area,” or abstract claims about “a simple first step.”
 - Avoid filler, rhetorical padding, exclamation marks, and repeated explanations.
 
